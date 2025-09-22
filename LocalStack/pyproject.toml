@@ -1,0 +1,7 @@
+[project]
+name = "localstack"
+version = "0.1.0"
+description = "A fully functional local AWS cloud stack"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
